@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Main">
+      <UniqueIdentifier>{4AF3887C-362A-8A0D-DF16-7010CB2C060F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\Core">
+      <UniqueIdentifier>{E2B52F17-4E20-E48D-975E-95330308C2E2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\Core\EventSys">
+      <UniqueIdentifier>{F2308F25-DE14-507B-4775-4ACE33783AFD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\OpenGL">
+      <UniqueIdentifier>{3EC5FDBD-AA7A-76B3-336F-708A9F236DB7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\OpenGL\Shader">
+      <UniqueIdentifier>{24E33D4B-10C7-FEA0-7927-F9F3652AE922}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\OpenGL\Texture">
+      <UniqueIdentifier>{9E489EFA-0AAA-7B08-9317-C2BAFF77B2C7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\OpenGL\TextureArray">
+      <UniqueIdentifier>{3D0933B6-292E-8236-5279-67C63EFD8054}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\World">
+      <UniqueIdentifier>{815D90FE-6D15-D24B-D61C-ABA7C2F36C3C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main\World\ThreadSafeQueue">
+      <UniqueIdentifier>{0C41E9D3-F850-95A4-610A-FAC24D39843D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Main\Core\Application.h">
+      <Filter>Main\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\Core\EventSys\InputEvent.h">
+      <Filter>Main\Core\EventSys</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\Core\Game.h">
+      <Filter>Main\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\Core\Log.h">
+      <Filter>Main\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\Core\Renderer.h">
+      <Filter>Main\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\Core\Window.h">
+      <Filter>Main\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\Error.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\OpenGL\ElementBuffer.h">
+      <Filter>Main\OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\OpenGL\Shader\Shader.h">
+      <Filter>Main\OpenGL\Shader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\OpenGL\Texture\Texture.h">
+      <Filter>Main\OpenGL\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\OpenGL\TextureArray\TextureArr.h">
+      <Filter>Main\OpenGL\TextureArray</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\OpenGL\VertexArray.h">
+      <Filter>Main\OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\OpenGL\VertexBuffer.h">
+      <Filter>Main\OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\OpenGL\VertexBufferLayout.h">
+      <Filter>Main\OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\World\BlockType.h">
+      <Filter>Main\World</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\World\Camera.h">
+      <Filter>Main\World</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\World\Chunk.h">
+      <Filter>Main\World</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\World\ChunkRequests.h">
+      <Filter>Main\World</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\World\FrustumX.h">
+      <Filter>Main\World</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\World\ThreadSafeQueue\ThreadSafeQueue.h">
+      <Filter>Main\World\ThreadSafeQueue</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\World\VoxelData.h">
+      <Filter>Main\World</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\World\World.h">
+      <Filter>Main\World</Filter>
+    </ClInclude>
+    <ClInclude Include="src\pch.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Main\Core\Application.cpp">
+      <Filter>Main\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\Core\EventSys\InputEvent.cpp">
+      <Filter>Main\Core\EventSys</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\Core\Game.cpp">
+      <Filter>Main\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\Core\Log.cpp">
+      <Filter>Main\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\Core\Renderer.cpp">
+      <Filter>Main\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\Core\Window.cpp">
+      <Filter>Main\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\Main.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\OpenGL\ElementBuffer.cpp">
+      <Filter>Main\OpenGL</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\OpenGL\Shader\Shader.cpp">
+      <Filter>Main\OpenGL\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\OpenGL\Texture\Texture.cpp">
+      <Filter>Main\OpenGL\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\OpenGL\TextureArray\TextureArr.cpp">
+      <Filter>Main\OpenGL\TextureArray</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\OpenGL\VertexArray.cpp">
+      <Filter>Main\OpenGL</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\OpenGL\VertexBuffer.cpp">
+      <Filter>Main\OpenGL</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\OpenGL\VertexBufferLayout.cpp">
+      <Filter>Main\OpenGL</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\World\Camera.cpp">
+      <Filter>Main\World</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\World\Chunk.cpp">
+      <Filter>Main\World</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\World\FrustumX.cpp">
+      <Filter>Main\World</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\World\VoxelData.cpp">
+      <Filter>Main\World</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\World\World.cpp">
+      <Filter>Main\World</Filter>
+    </ClCompile>
+    <ClCompile Include="src\glad.c" />
+    <ClCompile Include="src\pch.cpp" />
+  </ItemGroup>
+</Project>
